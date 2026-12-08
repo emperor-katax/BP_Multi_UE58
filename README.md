@@ -9,7 +9,7 @@ Home: www.kataxwork.com<br>
 > Blueprint only
 
 > [!IMPORTANT]
-> To use this application, intermediate blueprint programming skills with Unreal Engine, and knowledge of using <b>Events</b> and <b>GameMode</b>,object is required.
+> To use this application, intermediate blueprint programming skills with Unreal Engine, and knowledge of using <b>Events</b> and <b>GameMode</b> object is required.
 
 This application:
 
